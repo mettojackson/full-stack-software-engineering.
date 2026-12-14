@@ -9,7 +9,7 @@ const member: CohortMember = {
     name: "Metto Jackson",
     location: "Kenya",
     goals: [
-        "Become a skilled full-stack software engineer",
+        "become a skilled full-stack software engineer",
         "Improve my programming skills",
         "Develop practical software solutions",
         "Build my career in ICT and cybersecurity"
